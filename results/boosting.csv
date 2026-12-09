@@ -1,0 +1,2 @@
+student,model,mean_recall,mean_recall_sd,accuracy,accuracy_sd,main_metric,best_params
+Aimee Salazar Luna,boosting,0.6682,0.0127,0.8235,0.0046,mean_recall,"{""model__learning_rate"": 0.2, ""model__max_depth"": 3}"

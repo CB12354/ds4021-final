@@ -1,0 +1,2 @@
+student,model,mean_recall,mean_recall_sd,accuracy,accuracy_sd,main_metric,best_params
+Aimee Salazar Luna,random_forest,0.6664,0.0114,0.8172,0.0045,mean_recall,"{""model__max_depth"": null, ""model__max_features"": 0.75, ""model__n_estimators"": 300}"
