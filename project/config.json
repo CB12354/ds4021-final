@@ -1,0 +1,12 @@
+{
+  "dataset": "bike_sharing_hourly",
+  "question": "Which of our models best predicts hourly bike rentals using time of day, calendar information, and weather conditions?",
+  "group": "Aimee Salazar Luna, Seble Bedassa, Cameron Berryman",
+  "target": "rentals",
+  "task": "regression",
+  "main_metric": "rmse",
+  "classes": null,
+  "n_train": 8000,
+  "n_test": 2000,
+  "fingerprint": "dd435e27"
+}
