@@ -1,2 +1,2 @@
 student,model,mean_recall,mean_recall_sd,accuracy,accuracy_sd,main_metric,best_params
-Seble,svm,0.6618,0.013,0.8218,0.0045,mean_recall,"{""model__C"": 100, ""model__gamma"": 0.01}"
+Seble Bedassa,svm,0.6618,0.013,0.8218,0.0045,mean_recall,"{""model__C"": 100, ""model__gamma"": 0.01}"

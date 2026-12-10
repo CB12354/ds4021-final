@@ -1,2 +1,2 @@
 student,model,mean_recall,mean_recall_sd,accuracy,accuracy_sd,main_metric,best_params
-Seble,penalized_linear,0.6183,0.0121,0.8138,0.0054,mean_recall,"{""model__C"": 10, ""model__l1_ratio"": 0.0}"
+Seble Bedassa,penalized_linear,0.6183,0.0121,0.8138,0.0054,mean_recall,"{""model__C"": 10, ""model__l1_ratio"": 0.0}"
