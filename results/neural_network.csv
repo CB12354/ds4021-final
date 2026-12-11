@@ -1,0 +1,2 @@
+student,model,mean_recall,mean_recall_sd,accuracy,accuracy_sd,main_metric,best_params
+Cameron Berryman,neural_network,0.6684,0.01,0.8214,0.0054,mean_recall,"{""hidden"": [128, 64], ""dropout"": 0.2, ""lr"": 0.001, ""weight_decay"": 0.0}"

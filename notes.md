@@ -1,0 +1,9 @@
+Cam's notes on others' work
+- MODEL COMPARISON, PATH A: Take this with a grain of salt because I'm not a strong enough authority on statistics to prove it but can you double-check the math and claims? You may have way more statistical experience than me but I don't remember ever being taught that averaging two standard deviations from two completely different sources was an allowed thing to do. Ask a professor or an AI on making sure this is accurate.
+- CHECKLIST, PATH A: The "x"s are missing.
+- PATH A: I fixed some spelling issues.
+- Q1, PATH B: The analysis of the best random forest performance could be better. "adding more trees didn't help" is accurate but should be attributed to run-to-run variance, because RF is a method of bagging where adding more learners cannot hurt performance, it is just capped at a certain level. Boosting is where overfitting happens with too many learners. It also asks for *why* the best hyperparameters won, which doesn't seem to be covered in a lot of the sentences.
+- Q2, PATH B: Add "numeric" before column in "median of a column." The imputer for the categorical side uses the mode instead.
+
+- A AND B: There are TODO statements.
+- More generally: We had a research question on comparing the two different types of features (payment history or demographics) in how effective they were at predicting the target. This is more relevant to my section since some kind of feature importance metric (either coefficients or tree feature importance) is built into your tracks, but I didn't see any mention of it in either of your sections. The way this lab is built makes me think it wasn't meant for... well... *creativity* in how the features are used. Debating changing the question back to just "how well can you predict payment default based on payment history and demographics."
